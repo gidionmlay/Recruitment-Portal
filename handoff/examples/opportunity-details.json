@@ -1,0 +1,15 @@
+{
+  "opportunity": {
+    "id": "finance-research",
+    "slug": "finance-research",
+    "title": "Finance & Research Volunteer",
+    "availabilityStatus": "preview-only",
+    "location": "Arusha, Tanzania",
+    "arrangement": "Hybrid",
+    "durationMonths": 3,
+    "compensation": "Voluntary and unpaid",
+    "overview": ["Illustrative role overview; approved copy pending."],
+    "responsibilities": ["Illustrative research responsibility."]
+  },
+  "note": "Proposed shape; ownership and full content fields pending agreement."
+}

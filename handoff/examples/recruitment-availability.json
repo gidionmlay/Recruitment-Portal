@@ -1,0 +1,11 @@
+{
+  "recruitmentStatus": "preview-only",
+  "asOf": "2026-12-07T12:00:00Z",
+  "roles": [
+    {
+      "slug": "finance-research",
+      "status": "preview-only"
+    }
+  ],
+  "note": "Preview-only does not authorize submission. Live status and cache semantics require confirmation."
+}

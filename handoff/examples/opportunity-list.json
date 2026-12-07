@@ -1,0 +1,14 @@
+{
+  "status": "preview-only",
+  "opportunities": [
+    {
+      "id": "finance-research",
+      "slug": "finance-research",
+      "title": "Finance & Research Volunteer",
+      "category": "finance-research",
+      "displayOrder": 2,
+      "availabilityStatus": "preview-only"
+    }
+  ],
+  "note": "Shape proposal; one synthetic entry shown, not the complete five-role listing."
+}

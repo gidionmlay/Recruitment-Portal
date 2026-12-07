@@ -1,0 +1,12 @@
+# Current frontend architecture
+
+- `src/App.tsx`: public and application routes; development-only showcase lazy route. PublicLayout serves landing, discovery, role details, privacy status and fallback. ApplicationLayout keeps one feature provider mounted for `/apply`, `/apply/review`, `/application/success`.
+- `src/mocks/opportunities.ts`: current local preview role data and five approved public slugs; `src/types/recruitment.ts` describes discovery/detail data. Listing and details share this source. `preview-only` is eligible for a development application draft, **not proof of live recruitment**.
+- `src/features/application/steps/`: five React Hook Form screens. `application.schemas.ts` validates each and emits `NormalizedApplicationPayload`; role-specific prompt/suggestions come from `roleQuestions.config.ts`. Only the active role's answers enter the normalized payload.
+- `src/features/application/ApplicationProvider.tsx`: in-memory draft, preselection, per-role Step 04 memory, review edit snapshot/cancel, submission controller and accepted cleanup. Refresh clears state. No applicant data is stored or logged.
+- `src/features/application/submission/`: `submission.types.ts` is the typed service/request/result boundary. `submission.service.ts` validates and exposes an unavailable production adapter. `submission.mock.ts` implements DEV-only local scenarios. `useApplicationSubmission.ts` owns idle/validating/submitting/validation-error/rejected/uncertain/closed/accepted states, duplicate lock and attempt UUID. No HTTP adapter exists.
+- `src/components/application/review/` and `src/pages/ConfirmationPage.tsx`: presentation consumes normalized draft and accepted receipt; it does not parse server response envelopes. Known field identifiers map to application steps in `submission.service.ts`.
+
+All transport parsing should live in a new adapter behind `SubmissionService`. Presentation should keep using the discriminated `SubmissionResult`, not raw HTTP objects. A verified live configuration source must replace local availability. Do not expose credentials via Vite environment variables or write applicant data to browser storage. Keep `source: 'mock'` and production provenance distinct. No production fallback to a mock is allowed.
+
+`src/state/` and `src/schemas/application.ts` support the development-only design-system specimen. They are historical showcase contracts, not the canonical application payload. The showcase is excluded from production routing and build artifacts.

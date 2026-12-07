@@ -1,0 +1,45 @@
+{
+  "application": {
+    "personal": {
+      "fullName": "Neema Synthetic Applicant",
+      "email": "neema@example.test",
+      "phone": "+255754123456",
+      "location": "Njiro, Arusha"
+    },
+    "education": {
+      "academicStatus": "recent-graduate",
+      "institution": "Synthetic College",
+      "fieldOfStudy": "Economics",
+      "educationLevel": "bachelors-degree"
+    },
+    "opportunity": {
+      "primaryRoleSlug": "finance-research",
+      "alternativeRoleSlug": "content-creator",
+      "primaryRoleReason": "I enjoy practical research and learning."
+    },
+    "experience": {
+      "skills": ["Financial literacy", "Interviewing"],
+      "experienceLevel": "completed-projects",
+      "tools": ["Microsoft Excel"],
+      "noToolsExperience": false,
+      "portfolioUrl": null,
+      "roleQuestionId": "finance-research",
+      "roleQuestionPrompt": "Which financial challenge affecting young people interests you, and why?",
+      "roleQuestionAnswer": "I would explore how students plan everyday savings."
+    },
+    "motivation": {
+      "whyJoin": "To learn with others.",
+      "learnDevelop": "Research and synthesis.",
+      "contribute": "Prepare clear learning briefs.",
+      "weeklyAvailability": "5-to-10-hours",
+      "hybridAvailability": "discuss",
+      "referralSource": "university-college"
+    }
+  },
+  "declarations": {
+    "voluntary": true,
+    "accurate": true,
+    "privacy": true,
+    "noticeVersion": "APPROVED-VERSION-PENDING"
+  }
+}

@@ -1,0 +1,129 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Clash Grotesk';
+  src: url('/fonts/ClashGrotesk-Variable.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Inter;
+  src: url('/fonts/Inter-Regular.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Inter;
+  src: url('/fonts/Inter-Medium.otf') format('opentype');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: Inter;
+  src: url('/fonts/Inter-SemiBold.otf') format('opentype');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+/* Approved Steward Companion brand tokens and semantic extensions */
+@theme static {
+  --color-*: initial;
+  --color-primary: #6666cc;
+  --color-on-primary: #ffffff;
+  --color-foreground: #1a1a3e;
+  --color-background: #f8f8ff;
+  --color-surface: #ffffff;
+  --color-accent: #ccccff;
+  --color-accent-2: #b2f0e8;
+  --color-highlight: #ffd580;
+  --color-muted-foreground: #4a4a7a;
+  --color-border: #e3e3f2;
+  --color-success: #1f7567;
+  --color-warning: #8a5a00;
+  --color-destructive: #b3261e;
+  --color-focus: #6666cc;
+
+  /* Official Brand Palette Semantic Aliases */
+  --color-brand-primary: #ccccff;
+  --color-brand-secondary: #6666cc;
+  --color-brand-neutral: #f8f8ff;
+  --color-brand-accent: #b2f0e8;
+  --color-brand-energy: #ffd580;
+  --color-brand-dark: #1a1a3e;
+
+  /* Semantic Surface & State Extensions */
+  --color-primary-hover: #5353b7;
+  --color-dark-hover: #2a2a5c;
+  --color-energy-hover: #f5c663;
+  --color-on-dark: #f8f8ff;
+  --color-on-dark-muted: #c6c6e4;
+  --color-border-dark: rgba(248, 248, 255, 0.16);
+  --color-border-on-tint: rgba(26, 26, 62, 0.16);
+  --color-row-hover: rgba(204, 204, 255, 0.24);
+
+  --font-display: 'Clash Grotesk', sans-serif;
+  --font-sans: Inter, sans-serif;
+  --spacing: 0.25rem;
+
+  --text-hero: clamp(2.875rem, 7.2vw, 6.5rem);
+  --text-hero--line-height: 0.94;
+  --text-hero--letter-spacing: -0.04em;
+  --text-display: clamp(2.75rem, 6.12vw, 5.5rem);
+  --text-display--line-height: 0.99;
+  --text-display--letter-spacing: -0.035em;
+  --text-heading: clamp(2.25rem, 5vw, 4.5rem);
+  --text-heading--line-height: 1.05;
+  --text-heading--letter-spacing: -0.03em;
+  --text-section: clamp(2rem, 3.9vw, 3.5rem);
+  --text-section--line-height: 1.08;
+  --text-section--letter-spacing: -0.025em;
+  --text-title: clamp(1.5rem, 2.4vw, 2rem);
+  --text-title--line-height: 1.2;
+  --text-body: 1rem;
+  --text-body--line-height: 1.65;
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.5;
+
+  --radius-control: 0.5rem;
+  --radius-card: 0.75rem;
+  --container-content: 80rem;
+  --container-application: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+}
+
+:root {
+  color-scheme: light;
+  --motion-instant: 100ms;
+  --motion-fast: 150ms;
+  --motion-normal: 250ms;
+  --motion-moderate: 350ms;
+  --motion-slow: 500ms;
+  --page-padding: 20px;
+  --layout-columns: 4;
+  --section-space: 64px;
+  --nav-height: 64px;
+  --focus-width: 2px;
+  --focus-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page-padding: 32px;
+    --layout-columns: 8;
+    --section-space: 80px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --page-padding: 64px;
+    --layout-columns: 12;
+    --section-space: 112px;
+    --nav-height: 80px;
+  }
+}

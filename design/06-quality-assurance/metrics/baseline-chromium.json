@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-07T14:56:41.570Z",
+  "engine": "Chromium",
+  "project": "chromium",
+  "emulatedDevice": false,
+  "network": "local Vite server, no throttling",
+  "readings": [
+    {
+      "route": "/",
+      "domContentLoadedMs": 1225,
+      "loadMs": 1414,
+      "lcpMs": 1708,
+      "cls": 0.0007,
+      "resources": 60
+    },
+    {
+      "route": "/opportunities",
+      "domContentLoadedMs": 733,
+      "loadMs": 739,
+      "lcpMs": 1420,
+      "cls": 0.0005,
+      "resources": 68
+    },
+    {
+      "route": "/opportunities/finance-research",
+      "domContentLoadedMs": 941,
+      "loadMs": 945,
+      "lcpMs": 1396,
+      "cls": 0.0005,
+      "resources": 75
+    },
+    {
+      "route": "/apply",
+      "domContentLoadedMs": 490,
+      "loadMs": 492,
+      "lcpMs": 1164,
+      "cls": 0.0001,
+      "resources": 89
+    },
+    {
+      "route": "/apply/review",
+      "domContentLoadedMs": 466,
+      "loadMs": 634,
+      "lcpMs": 1100,
+      "cls": 0.0001,
+      "resources": 79
+    },
+    {
+      "route": "/application/success",
+      "domContentLoadedMs": 567,
+      "loadMs": 569,
+      "lcpMs": 928,
+      "cls": 0,
+      "resources": 76
+    }
+  ]
+}

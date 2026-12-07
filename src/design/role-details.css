@@ -1,0 +1,770 @@
+@layer base {
+  @media (max-width: 1023px) {
+    html:has(.rd-mobile-bar--visible) {
+      scroll-padding-bottom: 104px;
+    }
+  }
+}
+
+@layer components {
+  /* Role Details Hero */
+  .rd-hero {
+    background: var(--color-brand-primary);
+    color: var(--color-brand-dark);
+    padding-top: clamp(28px, 4vw, 48px);
+    padding-bottom: clamp(48px, 6vw, 84px);
+  }
+  .rd-hero__grid {
+    margin-top: clamp(32px, 5vw, 52px);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 36px;
+    align-items: end;
+  }
+  .rd-hero__eyebrow-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 16px;
+  }
+  .rd-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border: 1px solid var(--color-border-on-tint);
+    border-radius: 999px;
+    background: var(--color-brand-neutral);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-brand-dark);
+  }
+  .rd-status-pill--closed {
+    background: var(--color-brand-dark);
+    color: var(--color-on-dark);
+    border-color: var(--color-brand-dark);
+  }
+  .rd-hero__title {
+    margin: 16px 0 0;
+    max-width: 15ch;
+    font-family: var(--font-display);
+    font-size: clamp(2.25rem, 5.2vw, 5rem);
+    font-weight: 500;
+    line-height: 0.96;
+    letter-spacing: -0.035em;
+    color: var(--color-brand-dark);
+    overflow-wrap: break-word;
+  }
+  .rd-hero__tagline {
+    margin: 22px 0 0;
+    max-width: 52ch;
+    font-size: clamp(1.0625rem, 1.35vw, 1.25rem);
+    line-height: 1.55;
+    color: var(--color-brand-dark);
+  }
+  .rd-hero__meta {
+    margin: 28px 0 0;
+    padding: 18px 0 0;
+    border-top: 1px solid var(--color-border-on-tint);
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-brand-dark);
+  }
+  .rd-hero__meta li {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .rd-hero__meta svg {
+    width: 15px;
+    height: 15px;
+    stroke-width: 1.6;
+    flex: none;
+  }
+  .rd-hero__actions {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 24px;
+  }
+  .rd-hero__closed-note {
+    margin: 0;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-brand-dark);
+  }
+
+  /* Restrained Category-Harmonized Geometric Composition */
+  .rd-motif-wrap {
+    display: none;
+  }
+  .rd-motif {
+    position: relative;
+    height: 220px;
+    border: 1px solid var(--color-border-on-tint);
+    background: rgba(248, 248, 255, 0.36);
+    overflow: hidden;
+  }
+  .rd-motif__grid-v {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1px;
+    background: var(--color-border-on-tint);
+  }
+  .rd-motif__grid-h {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 1px;
+    background: var(--color-border-on-tint);
+  }
+  .rd-motif__ring-a {
+    position: absolute;
+    left: 22%;
+    top: 22%;
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    background: var(--color-brand-neutral);
+    border: 1px solid var(--color-border-on-tint);
+  }
+  .rd-motif__ring-b {
+    position: absolute;
+    right: 18%;
+    bottom: 16%;
+    width: 108px;
+    height: 108px;
+    border-radius: 50%;
+    background: var(--color-brand-accent);
+    border: 1px solid var(--color-border-on-tint);
+  }
+  .rd-motif__bar-1,
+  .rd-motif__bar-2,
+  .rd-motif__bar-3 {
+    position: absolute;
+    bottom: 0;
+    border-top: 1px solid var(--color-border-on-tint);
+    border-right: 1px solid var(--color-border-on-tint);
+  }
+  .rd-motif__bar-1 {
+    left: 14%;
+    width: 22%;
+    height: 44%;
+    background: var(--color-brand-neutral);
+  }
+  .rd-motif__bar-2 {
+    left: 36%;
+    width: 22%;
+    height: 66%;
+    background: var(--color-brand-accent);
+  }
+  .rd-motif__bar-3 {
+    left: 58%;
+    width: 22%;
+    height: 82%;
+    background: rgba(248, 248, 255, 0.72);
+  }
+  .rd-motif__frame {
+    position: absolute;
+    left: 16%;
+    top: 18%;
+    width: 52%;
+    height: 64%;
+    background: var(--color-brand-neutral);
+    border: 1px solid var(--color-border-on-tint);
+  }
+  .rd-motif__circle {
+    position: absolute;
+    right: 14%;
+    bottom: 14%;
+    width: 116px;
+    height: 116px;
+    border-radius: 50%;
+    background: var(--color-brand-accent);
+    border: 1px solid var(--color-border-on-tint);
+  }
+  .rd-motif__dot {
+    position: absolute;
+    right: 22px;
+    top: 22px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--color-brand-energy);
+  }
+  .rd-motif__caption {
+    margin: 12px 0 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-brand-dark);
+  }
+
+  @media (min-width: 1024px) {
+    .rd-hero__grid {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .rd-hero__main {
+      grid-column: 1 / span 8;
+    }
+    .rd-motif-wrap {
+      display: block;
+      grid-column: 9 / span 4;
+      border-left: 1px solid var(--color-border-on-tint);
+      padding-left: 28px;
+    }
+  }
+
+  /* Two-Column Editorial Content & Sticky Sidebar */
+  .rd-body {
+    background: var(--color-brand-neutral);
+    padding-block: var(--section-space);
+  }
+  .rd-body__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .rd-sidebar {
+    order: -1;
+  }
+  .rd-main {
+    min-width: 0;
+    display: grid;
+    gap: clamp(48px, 6vw, 80px);
+  }
+
+  @media (min-width: 1024px) {
+    .rd-body__grid {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .rd-main {
+      grid-column: 1 / span 7;
+    }
+    .rd-sidebar {
+      order: 0;
+      grid-column: 9 / span 4;
+      align-self: stretch;
+    }
+    .rd-sidebar__sticky {
+      position: sticky;
+      top: calc(var(--nav-height) + 28px);
+    }
+  }
+
+  /* Allow natural flow on short desktop viewports so sidebar content is never clipped */
+  @media (min-width: 1024px) and (max-height: 680px) {
+    .rd-sidebar__sticky {
+      position: static;
+    }
+  }
+
+  /* Opportunity Summary ("Opportunity at a glance") */
+  .rd-summary {
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    padding: clamp(22px, 3vw, 32px);
+  }
+  .rd-summary__heading {
+    margin: 0;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--color-border);
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-brand-dark);
+  }
+  .rd-summary__list {
+    margin: 0;
+    display: grid;
+  }
+  .rd-summary__row {
+    padding-block: 13px;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+  }
+  .rd-summary__term {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-muted-foreground);
+  }
+  .rd-summary__val {
+    margin: 0;
+    text-align: right;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-brand-dark);
+  }
+  .rd-summary__cta {
+    margin-top: 22px;
+    width: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 50px;
+    padding: 0 20px;
+    border-radius: var(--radius-control);
+    background: var(--color-brand-energy);
+    color: var(--color-brand-dark);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    transition:
+      background-color var(--motion-fast) ease,
+      transform var(--motion-fast) ease;
+  }
+  .rd-summary__cta:hover {
+    background: var(--color-energy-hover);
+    transform: translateY(-1px);
+  }
+  .rd-summary__cta:active {
+    transform: translateY(0);
+  }
+  .rd-summary__cta svg {
+    width: 17px;
+    height: 17px;
+    transition: transform var(--motion-fast) ease;
+  }
+  .rd-summary__cta:hover svg,
+  .rd-summary__cta:focus-visible svg {
+    transform: translate(3px, -3px);
+  }
+  .rd-summary__closed {
+    margin-top: 20px;
+    padding: 12px 14px;
+    border: 1px solid var(--color-border);
+    background: var(--color-brand-neutral);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-align: center;
+    color: var(--color-muted-foreground);
+  }
+  .rd-summary__note {
+    margin: 14px 0 0;
+    font-size: 0.75rem;
+    line-height: 1.55;
+    color: var(--color-muted-foreground);
+  }
+
+  /* Main Role Content Sections */
+  .rd-section {
+    padding-top: clamp(32px, 4vw, 44px);
+    border-top: 1px solid var(--color-border);
+  }
+  .rd-section:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
+  .rd-purpose-box {
+    margin: 24px 0 0;
+    padding-left: 18px;
+    border-left: 2px solid var(--color-brand-secondary);
+  }
+  .rd-purpose-box__label {
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-brand-secondary);
+  }
+  .rd-purpose-box__text {
+    margin: 6px 0 0;
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2vw, 1.5625rem);
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--color-brand-dark);
+    max-width: 46ch;
+  }
+  .rd-prose {
+    margin-top: 22px;
+    display: grid;
+    gap: 16px;
+    max-width: 64ch;
+  }
+  .rd-prose p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.72;
+    color: var(--color-muted-foreground);
+  }
+
+  /* Key Responsibilities — Numbered Editorial Rows */
+  .rd-numbered-list {
+    margin: 28px 0 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--color-border);
+  }
+  .rd-numbered-list__item {
+    padding-block: 18px;
+    border-bottom: 1px solid var(--color-border);
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr);
+    gap: 14px;
+    align-items: baseline;
+  }
+  .rd-numbered-list__num {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-brand-secondary);
+  }
+  .rd-numbered-list__text {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--color-brand-dark);
+    max-width: 58ch;
+  }
+
+  /* Candidate Profile */
+  .rd-fintech-callout {
+    margin-top: 24px;
+    padding: 18px 20px;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+  }
+  .rd-fintech-callout__title {
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-brand-dark);
+  }
+  .rd-fintech-callout__body {
+    margin: 6px 0 0;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: var(--color-muted-foreground);
+    max-width: 60ch;
+  }
+  .rd-profile-blocks {
+    margin-top: 28px;
+    display: grid;
+    gap: 28px;
+  }
+  .rd-subheading {
+    margin: 0 0 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-brand-secondary);
+  }
+  .rd-dash-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 10px;
+  }
+  .rd-dash-list li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: var(--color-brand-dark);
+    max-width: 60ch;
+  }
+  .rd-dash-list li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--color-brand-secondary);
+  }
+  .rd-tag-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .rd-tag {
+    padding: 7px 14px;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-brand-dark);
+  }
+  .rd-portfolio-note {
+    margin: 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-border);
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    color: var(--color-muted-foreground);
+    max-width: 60ch;
+  }
+
+  /* Expected Contributions */
+  .rd-contributions-grid {
+    margin: 28px 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr;
+    border-top: 1px solid var(--color-border);
+  }
+  .rd-contributions-grid__item {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+  }
+  .rd-contributions-grid__num {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-brand-secondary);
+  }
+  .rd-contributions-grid__label {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.25;
+    color: var(--color-brand-dark);
+  }
+
+  @media (min-width: 640px) {
+    .rd-contributions-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 32px;
+    }
+  }
+
+  /* Learning and Development (Brand Accent Surface) */
+  .rd-learning {
+    background: var(--color-brand-accent);
+    color: var(--color-brand-dark);
+    padding: clamp(28px, 4vw, 44px);
+    border-radius: 4px;
+  }
+  .rd-learning__pillars {
+    margin: 28px 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr;
+    border-top: 1px solid var(--color-border-on-tint);
+  }
+  .rd-learning__pillar {
+    padding-block: 18px;
+    border-bottom: 1px solid var(--color-border-on-tint);
+  }
+  .rd-learning__pillar-title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--color-brand-dark);
+  }
+  .rd-learning__pillar-desc {
+    margin: 6px 0 0;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--color-brand-dark);
+  }
+  .rd-learning__role-box {
+    margin-top: 24px;
+  }
+  .rd-learning__role-heading {
+    margin: 0 0 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-brand-dark);
+  }
+  .rd-learning__role-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 8px;
+  }
+  .rd-learning__role-list li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    color: var(--color-brand-dark);
+  }
+  .rd-learning__role-list li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+  }
+
+  @media (min-width: 640px) {
+    .rd-learning__pillars {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 28px;
+    }
+  }
+
+  /* Embedded Recruitment Process inside 7-column main flow */
+  .rd-process-embedded {
+    padding-top: clamp(32px, 4vw, 44px);
+    border-top: 1px solid var(--color-border);
+  }
+  .rd-process-embedded .lp-process__header {
+    margin-bottom: 32px;
+  }
+  @media (min-width: 1024px) {
+    .lp-timeline--embedded {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px 32px;
+    }
+  }
+
+  /* Related Opportunities */
+  .rd-related {
+    background: var(--color-brand-neutral);
+    border-top: 1px solid var(--color-border);
+    padding-block: var(--section-space);
+  }
+  .rd-related__header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px 24px;
+    margin-bottom: clamp(28px, 4vw, 44px);
+  }
+  .rd-related__back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--color-brand-secondary);
+    border-bottom: 1px solid var(--color-brand-secondary);
+    padding-bottom: 2px;
+  }
+  .rd-related__back svg {
+    width: 16px;
+    height: 16px;
+    transition: transform var(--motion-fast) ease;
+  }
+  .rd-related__back:hover svg {
+    transform: translate(3px, -3px);
+  }
+
+  /* Not Found / Unavailable / Error States */
+  .rd-state-section {
+    background: var(--color-brand-neutral);
+    padding-block: clamp(64px, 9vw, 120px);
+  }
+  .rd-state-box {
+    max-width: 620px;
+  }
+  .rd-state-actions {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 20px;
+  }
+
+  /* Contextual Mobile Sticky Application Bar */
+  .rd-mobile-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 35;
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    padding: 12px var(--page-padding) calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+  .rd-mobile-bar__inner {
+    max-width: var(--container-content);
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .rd-mobile-bar__info {
+    min-width: 0;
+    flex: 1;
+  }
+  .rd-mobile-bar__title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.25;
+    color: var(--color-brand-dark);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+  .rd-mobile-bar__meta {
+    margin: 2px 0 0;
+    font-size: 0.75rem;
+    color: var(--color-muted-foreground);
+  }
+  .rd-mobile-bar__cta {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: var(--radius-control);
+    background: var(--color-brand-energy);
+    color: var(--color-brand-dark);
+    font-size: 0.875rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .rd-mobile-bar__cta svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  /* Reserve space below footer on mobile when a role has an eligible mobile CTA bar */
+  @media (max-width: 1023px) {
+    .app-shell:has(.rd-page--has-mobile-cta) .lp-footer {
+      padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+    }
+  }
+  @media (min-width: 1024px) {
+    .rd-mobile-bar {
+      display: none;
+    }
+  }
+}
+

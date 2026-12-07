@@ -1,0 +1,7 @@
+node_modules
+dist
+package-lock.json
+public/fonts
+test-results
+playwright-report
+docs/dependency-audit.json

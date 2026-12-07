@@ -1,0 +1,10 @@
+{
+  "status": "accepted",
+  "receipt": {
+    "source": "production",
+    "reference": "EXAMPLE-NOT-A-REAL-REFERENCE",
+    "receivedAt": "2026-12-07T12:34:56Z",
+    "primaryRoleSlug": "finance-research",
+    "status": "received"
+  }
+}

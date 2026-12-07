@@ -1,0 +1,290 @@
+@layer components {
+  .ap-main--review {
+    max-width: calc(720px + 2 * var(--app-pad));
+  }
+  .review-intro-note {
+    display: flex;
+    gap: 12px;
+    padding: 0 0 28px;
+    color: var(--color-muted-foreground);
+    font-size: 14px;
+  }
+  .review-intro-note > span {
+    color: var(--color-brand-secondary);
+  }
+  .review-sections {
+    display: grid;
+    gap: 20px;
+  }
+  .review-sections .ap-review-section {
+    padding: 24px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-surface);
+  }
+  .review-sections .ap-review-section__header {
+    align-items: start;
+    gap: 12px;
+  }
+  .review-sections .ap-review-section__title {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+    font-size: 22px;
+  }
+  .review-index {
+    font-family: var(--font-sans);
+    color: var(--color-brand-secondary);
+    font-size: 12px;
+  }
+  .review-sections .ap-review-edit-btn {
+    flex-shrink: 0;
+    min-height: 44px;
+    min-width: 44px;
+    border: 0;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+  .ap-review-edit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  .review-sections .ap-review-row {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  .review-sections .ap-review-row dt {
+    font-size: 12px;
+    font-weight: 500;
+  }
+  .review-sections .ap-review-row dd {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 15px;
+    line-height: 1.75;
+  }
+  .review-sections .ap-review-dl {
+    gap: 20px;
+  }
+  .review-submit {
+    margin-top: 40px;
+  }
+  .review-demo {
+    border: 1px dashed var(--color-border);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 32px;
+    font-size: 14px;
+  }
+  .review-demo summary {
+    min-height: 28px;
+    cursor: pointer;
+    font-weight: 500;
+  }
+  .review-demo p,
+  .review-demo-toggle {
+    margin: 16px 0;
+    display: block;
+  }
+  .review-demo input,
+  .review-declarations input {
+    accent-color: var(--color-brand-secondary);
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+  .review-declarations {
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  .review-declarations legend {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+  .review-declarations > .text-link {
+    display: inline-block;
+    margin: 16px 0 8px;
+  }
+  .review-declaration {
+    border-bottom: 1px solid var(--color-border);
+    padding: 20px 0;
+  }
+  .review-declaration label {
+    display: flex;
+    align-items: start;
+    gap: 14px;
+    cursor: pointer;
+    line-height: 1.65;
+    font-size: 14px;
+  }
+  .review-declaration input {
+    scroll-margin-top: calc(var(--app-header-h) + 24px);
+    margin-top: 4px;
+  }
+  .review-declaration strong,
+  .review-declaration label > span > span {
+    display: block;
+  }
+  .review-declaration strong {
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  .review-feedback {
+    margin: 24px 0;
+    scroll-margin-top: 100px;
+  }
+  .review-feedback:empty {
+    margin: 0;
+  }
+  .review-errors {
+    padding-left: 18px;
+    display: grid;
+    gap: 10px;
+  }
+  .review-errors button {
+    text-align: left;
+  }
+  .review-submit-button {
+    width: 100%;
+    margin-top: 20px;
+    min-height: 56px;
+  }
+  .review-footnote {
+    text-align: center;
+    color: var(--color-muted-foreground);
+    font-size: 12px;
+    margin: 16px 0 36px;
+  }
+  .ap-edit-notice {
+    padding: 16px;
+    border-left: 2px solid var(--color-brand-secondary);
+    margin: 0 0 24px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .confirmation-illustration {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 104px;
+    height: 104px;
+    margin: 40px 0 32px;
+    background: var(--color-brand-accent);
+    border-radius: 50%;
+  }
+  .confirmation-illustration > span {
+    position: absolute;
+    inset: -7px;
+    border: 1px solid var(--color-brand-dark);
+    border-radius: 50%;
+    opacity: 0.18;
+  }
+  .confirmation-illustration svg {
+    width: 48px;
+    height: 48px;
+    color: var(--color-brand-dark);
+  }
+  .application-receipt {
+    background: var(--color-brand-accent);
+    border-radius: 8px;
+    padding: 24px;
+    margin: 36px 0 48px;
+    color: var(--color-brand-dark);
+  }
+  .application-receipt h2 {
+    font-family: var(--font-display);
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+  .application-receipt dl {
+    display: grid;
+    gap: 20px;
+  }
+  .application-receipt dt {
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+  .application-receipt dd {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+  }
+  .application-receipt .button {
+    margin: 16px 0 0;
+    padding-left: 0;
+  }
+  .receipt-reference {
+    font-variant-numeric: tabular-nums;
+  }
+  .recruitment-next > h2 {
+    font-family: var(--font-display);
+    font-size: 32px;
+    margin: 10px 0 16px;
+  }
+  .recruitment-next p {
+    color: var(--color-muted-foreground);
+    line-height: 1.7;
+  }
+  .recruitment-next ol {
+    padding: 0;
+    list-style: none;
+    margin: 28px 0;
+  }
+  .recruitment-next li {
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    gap: 16px;
+    padding: 20px 0;
+    border-top: 1px solid var(--color-border);
+  }
+  .recruitment-next li > span {
+    color: var(--color-brand-secondary);
+    font-size: 12px;
+    padding-top: 4px;
+  }
+  .recruitment-next h3 {
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .recruitment-next li p {
+    font-size: 14px;
+  }
+  .confirmation-home {
+    margin-top: 32px;
+  }
+  .confirmation-motto {
+    font-family: var(--font-display);
+    font-size: 20px;
+    margin-top: 48px;
+  }
+  .confirmation-page,
+  .review-submit {
+    overflow-wrap: anywhere;
+  }
+  @media (min-width: 640px) {
+    .review-sections .ap-review-dl {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .review-sections .ap-review-row:has(dd) {
+      min-width: 0;
+    }
+    .review-sections section:nth-child(n + 3) .ap-review-row:last-child {
+      grid-column: 1 / -1;
+    }
+    .review-sections section:nth-child(5) .ap-review-row:nth-child(-n + 3) {
+      grid-column: 1 / -1;
+    }
+  }
+  @media (max-width: 639px) {
+    .review-sections .ap-review-section {
+      padding: 16px;
+    }
+    .review-sections .ap-review-section__title {
+      font-size: 20px;
+      gap: 8px;
+    }
+    .confirmation-home {
+      width: 100%;
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "validation-error",
+  "issues": [
+    {
+      "field": "personal.email",
+      "code": "INVALID_EMAIL"
+    },
+    {
+      "field": "experience.roleQuestionAnswer",
+      "code": "REQUIRED"
+    }
+  ]
+}

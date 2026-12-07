@@ -1,0 +1,4 @@
+{
+  "clientState": "uncertain",
+  "note": "Client classification after timeout or malformed response, not necessarily an API response. Do not automatically retry."
+}
